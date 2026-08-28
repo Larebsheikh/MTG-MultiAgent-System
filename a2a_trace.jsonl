@@ -1,0 +1,40 @@
+{"timestamp": 1787917644.9026089, "from": "orchestrator", "to": "game_state", "task": "analyze_state", "payload": {"life_diff": 0, "mana": 1, "hand_size": 5}}
+{"timestamp": 1787917644.9026089, "from": "orchestrator", "to": "opponent", "task": "analyze_opponent", "payload": {"archetype": "aggro", "threat": "high"}}
+{"timestamp": 1787917644.9182448, "from": "orchestrator", "to": "strategy", "task": "score_strategies", "payload": {"plan": "Curve out lands and creatures"}}
+{"timestamp": 1787917644.9182448, "from": "orchestrator", "to": "decision", "task": "decide", "payload": {"chosen_action": {"action": "cast_spell", "card": "Shock", "cost": 1.0}, "weights": {"RL": 0.45, "TR": 0.25, "Heuristic": 0.3}}}
+{"timestamp": 1787917644.9182448, "from": "orchestrator", "to": "explanation", "task": "explain", "payload": {"explanation": "The agent executed 'cast_spell' [Shock] to fulfill plan 'Curve out lands and creatures'. Current life differential is 0 with 1 available mana."}}
+{"timestamp": 1787917644.9410384, "from": "orchestrator", "to": "game_state", "task": "analyze_state", "payload": {"life_diff": 2, "mana": 0.0, "hand_size": 4}}
+{"timestamp": 1787917644.9440312, "from": "orchestrator", "to": "opponent", "task": "analyze_opponent", "payload": {"archetype": "aggro", "threat": "high"}}
+{"timestamp": 1787917644.945104, "from": "orchestrator", "to": "strategy", "task": "score_strategies", "payload": {"plan": "Curve out lands and creatures"}}
+{"timestamp": 1787917644.956319, "from": "orchestrator", "to": "decision", "task": "decide", "payload": {"chosen_action": {"action": "play_land", "card": "Mountain", "cost": 0}, "weights": {"RL": 0.45, "TR": 0.25, "Heuristic": 0.3}}}
+{"timestamp": 1787917644.9712172, "from": "orchestrator", "to": "explanation", "task": "explain", "payload": {"explanation": "The agent executed 'play_land' [Mountain] to fulfill plan 'Curve out lands and creatures'. Current life differential is 2 with 0.0 available mana."}}
+{"timestamp": 1787917644.9891405, "from": "orchestrator", "to": "game_state", "task": "analyze_state", "payload": {"life_diff": 2, "mana": 1.0, "hand_size": 3}}
+{"timestamp": 1787917644.9938104, "from": "orchestrator", "to": "opponent", "task": "analyze_opponent", "payload": {"archetype": "aggro", "threat": "high"}}
+{"timestamp": 1787917644.9958067, "from": "orchestrator", "to": "strategy", "task": "score_strategies", "payload": {"plan": "Curve out lands and creatures"}}
+{"timestamp": 1787917644.9958067, "from": "orchestrator", "to": "decision", "task": "decide", "payload": {"chosen_action": {"action": "cast_spell", "card": "Goblin Guide", "cost": 1.0}, "weights": {"RL": 0.45, "TR": 0.25, "Heuristic": 0.3}}}
+{"timestamp": 1787917645.022613, "from": "orchestrator", "to": "explanation", "task": "explain", "payload": {"explanation": "The agent executed 'cast_spell' [Goblin Guide] to fulfill plan 'Curve out lands and creatures'. Current life differential is 2 with 1.0 available mana."}}
+{"timestamp": 1787917645.0389173, "from": "orchestrator", "to": "game_state", "task": "analyze_state", "payload": {"life_diff": 2, "mana": 0.0, "hand_size": 2}}
+{"timestamp": 1787917645.0439882, "from": "orchestrator", "to": "opponent", "task": "analyze_opponent", "payload": {"archetype": "aggro", "threat": "high"}}
+{"timestamp": 1787917645.0573528, "from": "orchestrator", "to": "strategy", "task": "score_strategies", "payload": {"plan": "Curve out lands and creatures"}}
+{"timestamp": 1787917645.0721407, "from": "orchestrator", "to": "decision", "task": "decide", "payload": {"chosen_action": {"action": "attack", "creature": "Goblin Guide", "power": 2}, "weights": {"RL": 0.45, "TR": 0.25, "Heuristic": 0.3}}}
+{"timestamp": 1787917645.0721407, "from": "orchestrator", "to": "explanation", "task": "explain", "payload": {"explanation": "The agent executed 'attack' [Goblin Guide] to fulfill plan 'Curve out lands and creatures'. Current life differential is 2 with 0.0 available mana."}}
+{"timestamp": 1787917645.0721407, "from": "orchestrator", "to": "game_state", "task": "analyze_state", "payload": {"life_diff": 4, "mana": 0.0, "hand_size": 2}}
+{"timestamp": 1787917645.0721407, "from": "orchestrator", "to": "opponent", "task": "analyze_opponent", "payload": {"archetype": "aggro", "threat": "high"}}
+{"timestamp": 1787917645.0891972, "from": "orchestrator", "to": "strategy", "task": "score_strategies", "payload": {"plan": "Curve out lands and creatures"}}
+{"timestamp": 1787917645.0931032, "from": "orchestrator", "to": "decision", "task": "decide", "payload": {"chosen_action": {"action": "play_land", "card": "Forest", "cost": 0}, "weights": {"RL": 0.45, "TR": 0.25, "Heuristic": 0.3}}}
+{"timestamp": 1787917645.1052835, "from": "orchestrator", "to": "explanation", "task": "explain", "payload": {"explanation": "The agent executed 'play_land' [Forest] to fulfill plan 'Curve out lands and creatures'. Current life differential is 4 with 0.0 available mana."}}
+{"timestamp": 1787917645.1116219, "from": "orchestrator", "to": "game_state", "task": "analyze_state", "payload": {"life_diff": 4, "mana": 1.0, "hand_size": 1}}
+{"timestamp": 1787917645.172493, "from": "orchestrator", "to": "opponent", "task": "analyze_opponent", "payload": {"archetype": "aggro", "threat": "high"}}
+{"timestamp": 1787917645.189052, "from": "orchestrator", "to": "strategy", "task": "score_strategies", "payload": {"plan": "Curve out lands and creatures"}}
+{"timestamp": 1787917645.2030494, "from": "orchestrator", "to": "decision", "task": "decide", "payload": {"chosen_action": {"action": "cast_spell", "card": "Lightning Bolt", "cost": 1.0}, "weights": {"RL": 0.45, "TR": 0.25, "Heuristic": 0.3}}}
+{"timestamp": 1787917645.2068372, "from": "orchestrator", "to": "explanation", "task": "explain", "payload": {"explanation": "The agent executed 'cast_spell' [Lightning Bolt] to fulfill plan 'Curve out lands and creatures'. Current life differential is 4 with 1.0 available mana."}}
+{"timestamp": 1787917645.2138374, "from": "orchestrator", "to": "game_state", "task": "analyze_state", "payload": {"life_diff": 5, "mana": 2, "hand_size": 1}}
+{"timestamp": 1787917645.2158391, "from": "orchestrator", "to": "opponent", "task": "analyze_opponent", "payload": {"archetype": "aggro", "threat": "low"}}
+{"timestamp": 1787917645.218837, "from": "orchestrator", "to": "strategy", "task": "score_strategies", "payload": {"plan": "Curve out lands and creatures"}}
+{"timestamp": 1787917645.22264, "from": "orchestrator", "to": "decision", "task": "decide", "payload": {"chosen_action": {"action": "attack", "creature": "Goblin Guide", "power": 2}, "weights": {"RL": 0.45, "TR": 0.25, "Heuristic": 0.3}}}
+{"timestamp": 1787917645.226158, "from": "orchestrator", "to": "explanation", "task": "explain", "payload": {"explanation": "The agent executed 'attack' [Goblin Guide] to fulfill plan 'Curve out lands and creatures'. Current life differential is 5 with 2 available mana."}}
+{"timestamp": 1787917645.2325912, "from": "orchestrator", "to": "game_state", "task": "analyze_state", "payload": {"life_diff": 7, "mana": 2, "hand_size": 1}}
+{"timestamp": 1787917645.2361703, "from": "orchestrator", "to": "opponent", "task": "analyze_opponent", "payload": {"archetype": "aggro", "threat": "low"}}
+{"timestamp": 1787917645.2407107, "from": "orchestrator", "to": "strategy", "task": "score_strategies", "payload": {"plan": "Curve out lands and creatures"}}
+{"timestamp": 1787917645.2437115, "from": "orchestrator", "to": "decision", "task": "decide", "payload": {"chosen_action": {"action": "play_land", "card": "Mountain", "cost": 0}, "weights": {"RL": 0.45, "TR": 0.25, "Heuristic": 0.3}}}
+{"timestamp": 1787917645.2571268, "from": "orchestrator", "to": "explanation", "task": "explain", "payload": {"explanation": "The agent executed 'play_land' [Mountain] to fulfill plan 'Curve out lands and creatures'. Current life differential is 7 with 2 available mana."}}

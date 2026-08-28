@@ -1,0 +1,13 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.egg-info/
+.env
+
+# Large dataset files (do not push to git)
+*.json
+*.jsonl
+
+# EXCLUSIONS: Keep your trace evidence log
+!a2a_trace.jsonl
+!reports/*.jsonl
